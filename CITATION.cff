@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "2026 Gulf & MENA Salary Benchmarks Dataset (7 Countries, 118 Role Benchmarks)"
+authors:
+  - name: "5Tawzeef.com"
+url: "https://5tawzeef.com/en/salaries"
+repository-code: "https://github.com/5tawzeef-debug/gulf-mena-salary-benchmarks-2026"
+license: CC-BY-4.0
+version: "2026"
+date-released: "2026-12-23"
