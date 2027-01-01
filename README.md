@@ -26,3 +26,7 @@ A comprehensive bilingual (English + Arabic) compensation dataset covering **118
 
 ## Citation
 > 5Tawzeef.com (2026). *2026 Gulf & MENA Salary Benchmarks Dataset (7 Countries, 118 Roles)*. https://5tawzeef.com/en/salaries
+
+## Snapshot & freshness
+
+This repository is a **December 2026 snapshot** (snapshot/updated: 2026-12-23), not a live feed. Figures may have changed since then — check the source site for current values: https://5tawzeef.com/en/salaries
